@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "riftstep",
+  "version": "${version}",
+  "name": "Riftstep",
+  "description": "Craft a Rift Shard to blink forward, with a particle trail and collision-checked landings.",
+  "license": "CC0-1.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "io.github.lumi010.riftstep.Riftstep"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-registry-sync-v0": "*"
+  }
+}

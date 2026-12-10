@@ -1,0 +1,80 @@
+:root {
+  color-scheme: dark;
+  --bg: #0d1218;
+  --surface: #141c25;
+  --line: #2b3a48;
+  --ink: #eef4f7;
+  --muted: #b7c4cc;
+  --teal: #79efe4;
+  --gold: #ffd58b;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 1rem/1.6 "Segoe UI", system-ui, sans-serif;
+}
+.wrap { width: min(71rem, calc(100% - 3rem)); margin-inline: auto; }
+a { color: var(--teal); text-underline-offset: .23rem; }
+a:hover { color: var(--gold); }
+a:focus-visible { outline: .15rem solid var(--gold); outline-offset: .3rem; }
+h1, h2, h3, p, figure { margin: 0; }
+h1, h2, h3 { line-height: 1.12; }
+.site-header, .footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding-block: 1.5rem;
+}
+.site-header { border-bottom: 1px solid var(--line); }
+.site-header a { text-decoration: none; }
+.site-header nav { display: flex; gap: 1.25rem; }
+.name { font-weight: 700; color: var(--ink); }
+.hero {
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: center;
+  padding-block: clamp(3rem, 8vw, 7rem) 3.5rem;
+}
+h1 { font-size: clamp(2.7rem, 6vw, 5.7rem); letter-spacing: -.065em; }
+.stack { color: var(--teal); font-size: .92rem; margin-bottom: .85rem; }
+.lede { color: var(--muted); max-width: 30ch; margin-block: 1rem 1.5rem; }
+.button {
+  display: inline-block;
+  padding: .68rem 1rem;
+  background: var(--teal);
+  color: #102724;
+  border-radius: .25rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.button:hover { color: #102724; background: var(--gold); }
+figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+figcaption { color: var(--muted); font-size: .82rem; margin-top: .55rem; }
+.work, .install { padding-block: 2rem 3.5rem; border-top: 1px solid var(--line); }
+h2 { font-size: 2rem; margin-bottom: 1.35rem; }
+h3 { font-size: 1.5rem; margin-bottom: .6rem; }
+article {
+  padding: clamp(1.1rem, 3vw, 2rem);
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+.feature { border-inline-start: .2rem solid var(--teal); margin-bottom: 1rem; }
+.grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+.detail { color: var(--muted); margin-block: .65rem 1rem; }
+.install p { max-width: 70ch; margin-bottom: .8rem; }
+.footer { border-top: 1px solid var(--line); font-size: .9rem; }
+
+@media (max-width: 48rem) {
+  .wrap { width: calc(100% - 2rem); }
+  .hero, .grid { grid-template-columns: 1fr; }
+  .hero { gap: 1.6rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

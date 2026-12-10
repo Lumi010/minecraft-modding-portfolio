@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:compass",
+    "minecraft:amethyst_shard"
+  ],
+  "result": {
+    "id": "echo_relay:vault_key",
+    "count": 1
+  }
+}

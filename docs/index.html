@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muhammad Momin | Minecraft Modding</title>
+  <meta name="description" content="Three Java and Fabric mods by Muhammad Momin, with source code, downloadable builds, and in-game tests.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header wrap">
+    <a class="name" href="./">Muhammad Momin</a>
+    <nav aria-label="Portfolio">
+      <a href="#mods">Mods</a>
+      <a href="https://github.com/Lumi010/minecraft-modding-portfolio">GitHub</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <p class="stack">Java 21 · Fabric · Minecraft 1.21.11</p>
+        <h1 id="title">Minecraft Modding</h1>
+        <p class="lede">Three playable mods with Java source, downloadable builds, and test instructions.</p>
+        <a class="button" href="https://github.com/Lumi010/minecraft-modding-portfolio/releases/tag/v0.1.0">Download builds</a>
+      </div>
+      <figure>
+        <img src="assets/echo-relay-replay.png" alt="A cyan spectral echo stands on the blue tile beside a closed vault gate." width="854" height="480">
+        <figcaption>Echo Relay · In-game screenshot</figcaption>
+      </figure>
+    </section>
+    <section class="work" id="mods" aria-labelledby="mods-title">
+      <h2 id="mods-title">Mods</h2>
+      <article class="feature">
+        <h3>Echo Relay</h3>
+        <p>Record your route to the blue tile. Replay it as a glowing echo while you reach gold. The vault opens when both tiles are held together.</p>
+        <p class="detail">Server-tick recording, a separate vault dimension, six timing checks, and a Minecraft integration test.</p>
+        <a href="https://github.com/Lumi010/minecraft-modding-portfolio/tree/main/mods/echo-relay">Source and play guide <span aria-hidden="true">↗</span></a>
+      </article>
+      <div class="grid">
+        <article>
+          <h3>Riftstep</h3>
+          <p>Blink forward with a craftable shard, a particle trail, and a cooldown.</p>
+          <p class="detail">The server checks walls, standing clearance, and landing surfaces within a bounded search.</p>
+          <a href="https://github.com/Lumi010/minecraft-modding-portfolio/tree/main/mods/riftstep">Source and play guide <span aria-hidden="true">↗</span></a>
+        </article>
+        <article>
+          <h3>Rescue Beacon</h3>
+          <p>Bind a compass to a beacon and recall after an interruptible countdown.</p>
+          <p class="detail">The mod saves player bindings and checks that the beacon and landing area are still usable.</p>
+          <a href="https://github.com/Lumi010/minecraft-modding-portfolio/tree/main/mods/rescue-beacon">Source and play guide <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+    <section class="install" aria-labelledby="install-title">
+      <h2 id="install-title">Play the mods</h2>
+      <p>Use a Minecraft Java 1.21.11 profile with Fabric Loader 0.20.1 or newer and Fabric API. Add the release JARs to the profile’s <code>mods</code> folder. For a quick start, add the Echo Relay demo world to <code>saves</code> and take the key from the chest near spawn.</p>
+      <a href="https://github.com/Lumi010/minecraft-modding-portfolio/releases/tag/v0.1.0">Get the JARs and demo world <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+  <footer class="wrap footer"><a href="https://github.com/Lumi010">Muhammad Momin on GitHub</a></footer>
+</body>
+</html>

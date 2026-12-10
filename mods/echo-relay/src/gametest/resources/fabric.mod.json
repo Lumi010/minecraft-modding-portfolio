@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "echo_relay_tests",
+  "version": "1.0.0",
+  "name": "Echo Relay integration tests",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-client-gametest": [
+      "io.github.lumi010.echorelay.VaultGameTest"
+    ]
+  }
+}

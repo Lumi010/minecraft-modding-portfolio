@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "echo_relay",
+  "version": "${version}",
+  "name": "Echo Relay",
+  "description": "Record an echo and solve a synchronized two-plate puzzle in a separate vault.",
+  "license": "CC0-1.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "io.github.lumi010.echorelay.EchoRelay"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-resource-loader-v0": "*",
+    "fabric-registry-sync-v0": "*",
+    "fabric-command-api-v2": "*",
+    "fabric-events-interaction-v0": "*",
+    "fabric-networking-api-v1": "*",
+    "fabric-lifecycle-events-v1": "*"
+  }
+}

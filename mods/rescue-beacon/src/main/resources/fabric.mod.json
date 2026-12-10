@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "rescue_beacon",
+  "version": "${version}",
+  "name": "Rescue Beacon",
+  "description": "Bind a compass to a personal beacon and recall after a short countdown.",
+  "license": "CC0-1.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "io.github.lumi010.rescuebeacon.RescueBeacon"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api-base": "*",
+    "fabric-entity-events-v1": "*",
+    "fabric-events-interaction-v0": "*",
+    "fabric-lifecycle-events-v1": "*"
+  }
+}
