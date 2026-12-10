@@ -31,5 +31,3 @@ Each directory under [mods](mods) or [plugins](plugins) is an independent Gradle
 - **Riftstep:** release build and client startup verified. The project README includes a checklist for walls, ledges, and cooldowns.
 - **Rescue Beacon:** release build, client startup, and the main bind-and-recall flow verified in a local world.
 - **Rescue Beacon for Paper:** three MockBukkit tests verify delayed recall, obstruction during the countdown, and bindings surviving a reload.
-
-[Skills and interview notes](SKILLS.md)
