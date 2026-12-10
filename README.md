@@ -1,6 +1,6 @@
 # Muhammad Momin | Minecraft Modding Portfolio
 
-Three Java/Fabric projects for Minecraft 1.21.11. **Echo Relay** is the showcase: a solo puzzle where a recording of your own route becomes your partner.
+Three Fabric mods and a Paper plugin for Minecraft 1.21.11. **Echo Relay** is a solo puzzle where a recording of your own route becomes your partner.
 
 ![A cyan echo holds the blue tile during playback inside the Echo Relay vault.](docs/assets/echo-relay-replay.png)
 
@@ -11,6 +11,7 @@ Three Java/Fabric projects for Minecraft 1.21.11. **Echo Relay** is the showcase
 | [Echo Relay](mods/echo-relay) | Record a route, replay an echo, and hold both vault tiles at once to open a gate. | Server-tick recording, a testable state machine, a custom dimension, and Java checks plus an integrated Minecraft test. |
 | [Riftstep](mods/riftstep) | Craft a shard and blink forward with a particle trail and a cooldown. | A bounded collision and landing search, custom item and recipe, and server-side activation. |
 | [Rescue Beacon](mods/rescue-beacon) | Bind a compass to a beacon and recall after a short countdown. | Per-player saved bindings, recall interruption, and checks for missing or obstructed beacons. |
+| [Rescue Beacon for Paper](plugins/rescue-beacon-paper) | Use the same compass mechanic on a Paper server. | Paper event listeners, scheduled recall, permissions, and saved bindings with MockBukkit tests. |
 
 ## Play
 
@@ -20,12 +21,15 @@ Three Java/Fabric projects for Minecraft 1.21.11. **Echo Relay** is the showcase
 
 The player downloads are the versioned JARs. The Gradle projects below are available for development and review.
 
+For **Paper 1.21.11**, copy the [Rescue Beacon Paper JAR](https://github.com/Lumi010/minecraft-modding-portfolio/releases/download/rescue-beacon-paper-v0.1.0/rescue-beacon-paper-0.1.0.jar) into the server's `plugins` folder and restart.
+
 ## Build and verify
 
-Each directory under [mods](mods) is an independent Gradle project. Use Java 21 and run `./gradlew build` or `gradlew.bat build` from that project's folder. The normal JAR is created under `build/libs`. Each project's README covers gameplay and the verification steps.
+Each directory under [mods](mods) or [plugins](plugins) is an independent Gradle project. Use Java 21 and run `./gradlew build` or `gradlew.bat build` from that project's folder. The JAR is created under `build/libs`. Each project's README covers gameplay and verification.
 
 - **Echo Relay:** `check` runs six timing checks. `runClientGameTest` creates a disposable world and tests key entry, button interactions, a failed attempt, a successful gate unlock, reset, and return travel.
 - **Riftstep:** release build and client startup verified. The project README includes a checklist for walls, ledges, and cooldowns.
 - **Rescue Beacon:** release build, client startup, and the main bind-and-recall flow verified in a local world.
+- **Rescue Beacon for Paper:** three MockBukkit tests verify delayed recall, obstruction during the countdown, and bindings surviving a reload.
 
 [Skills and interview notes](SKILLS.md)

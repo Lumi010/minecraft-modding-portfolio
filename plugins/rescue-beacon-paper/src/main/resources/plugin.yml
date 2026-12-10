@@ -1,0 +1,9 @@
+name: RescueBeacon
+version: '0.1.0'
+main: io.github.lumi010.rescuepaper.RescueBeaconPlugin
+api-version: '1.21.11'
+description: Bind a compass to a beacon for a delayed recall.
+permissions:
+  rescuebeacon.use:
+    description: Bind and recall to a rescue beacon.
+    default: true
