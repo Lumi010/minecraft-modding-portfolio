@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:lantern",
+    "minecraft:string",
+    "minecraft:amethyst_shard"
+  ],
+  "result": {
+    "id": "cavethread:thread_lantern",
+    "count": 1
+  }
+}

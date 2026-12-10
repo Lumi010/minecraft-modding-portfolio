@@ -1,0 +1,7 @@
+{
+  "item.cavethread.thread_lantern": "Thread Lantern",
+  "cavethread.no_trail": "Leave a breadcrumb in this dimension first.",
+  "cavethread.pulse": "Nearby breadcrumbs: %s",
+  "cavethread.mark": "Breadcrumb saved (%s / 12)",
+  "cavethread.spacing": "Move at least four blocks from your last breadcrumb."
+}

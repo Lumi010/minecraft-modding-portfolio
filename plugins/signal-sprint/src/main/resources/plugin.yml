@@ -1,0 +1,14 @@
+name: SignalSprint
+version: '0.1.0'
+main: io.github.lumi010.signalsprint.SignalSprint
+api-version: '1.21.11'
+description: Checkpoint time trials for Paper servers.
+commands:
+  signalsprint:
+    description: Set up or run a checkpoint course.
+    usage: /signalsprint help
+    aliases: [sprint]
+permissions:
+  signalsprint.setup:
+    description: Edit the sprint course.
+    default: op

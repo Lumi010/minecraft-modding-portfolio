@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "cavethread",
+  "version": "${version}",
+  "name": "Cave Thread",
+  "description": "A handheld lantern for leaving private cave breadcrumbs.",
+  "license": "CC0-1.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "io.github.lumi010.cavethread.CaveThread"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-registry-sync-v0": "*",
+    "fabric-networking-api-v1": "*",
+    "fabric-lifecycle-events-v1": "*"
+  }
+}
