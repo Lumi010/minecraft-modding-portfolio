@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Play Echo Relay and review Rescue Beacon for Paper. Includes a Minecraft demo, screenshots, source, release downloads, and test results.">
+  <title>Project demos and downloads | Muhammad Momin</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="showcase.css">
+</head>
+<body>
+  <header class="site-header wrap">
+    <a class="name" href="../">Muhammad Momin</a>
+    <nav aria-label="Showcase navigation"><a href="#downloads">Downloads</a><a href="#testing">Tests</a><a href="https://github.com/Lumi010/minecraft-modding-portfolio">GitHub</a></nav>
+  </header>
+  <main class="wrap">
+    <section class="intro" aria-labelledby="title">
+      <p class="stack">Minecraft Java 1.21.11 · Fabric and Paper</p>
+      <h1 id="title">Minecraft projects</h1>
+      <p class="lede">Play a puzzle with your own recorded echo, or review a server plugin that lets players recall to a saved beacon.</p>
+      <div class="actions"><a class="button" href="#echo">Watch Echo Relay</a><a class="secondary-button" href="#downloads">Get the builds</a></div>
+    </section>
+    <section class="showcase-section" id="echo" aria-labelledby="echo-title">
+      <div class="project-layout">
+        <div>
+          <p class="stack">Fabric mod</p>
+          <h2 id="echo-title">Echo Relay</h2>
+          <p>Record a route to the cyan plate. Play it back and reach the gold plate while your echo holds cyan. The gate opens when both plates stay active for eight consecutive server ticks.</p>
+          <p class="detail">A craftable Vault Key takes players to a separate dimension. The demo save has a key in the chest near spawn.</p>
+          <a href="https://github.com/Lumi010/minecraft-modding-portfolio/tree/main/mods/echo-relay">Source and play guide</a>
+        </div>
+        <figure>
+          <video controls playsinline preload="metadata" poster="../assets/echo-relay-replay.png" aria-label="Echo Relay gameplay demonstration">
+            <source src="../assets/echo-relay-demo.mp4" type="video/mp4">
+            <track kind="captions" src="../assets/echo-relay-demo.vtt" srclang="en" label="English" default>
+          </video>
+          <figcaption>In-game footage captured during the Minecraft integration test.</figcaption>
+        </figure>
+      </div>
+      <div class="screenshots" aria-label="Echo Relay screenshots">
+        <figure><a href="../assets/echo-relay-vault.png"><img src="../assets/echo-relay-vault.png" width="854" height="480" loading="lazy" alt="Two consoles and the closed gate at the start of the Echo Relay puzzle"></a><figcaption>The vault and its two consoles</figcaption></figure>
+        <figure><a href="../assets/echo-relay-replay.png"><img src="../assets/echo-relay-replay.png" width="854" height="480" loading="lazy" alt="A cyan echo holds the first plate during playback"></a><figcaption>The recorded echo holds cyan</figcaption></figure>
+        <figure><a href="../assets/echo-relay-gate-open.png"><img src="../assets/echo-relay-gate-open.png" width="854" height="480" loading="lazy" alt="The vault gate is open after both plates synchronize"></a><figcaption>The gate opens after both plates sync</figcaption></figure>
+      </div>
+    </section>
+    <section class="showcase-section" aria-labelledby="paper-title">
+      <div class="project-layout">
+        <div>
+          <p class="stack">Paper plugin</p>
+          <h2 id="paper-title">Rescue Beacon</h2>
+          <p>Sneak and right-click a beacon with a compass to bind it. Use the compass in open air to recall after three seconds.</p>
+          <p class="detail">Damage cancels the recall. The plugin validates the landing again before teleporting and stores each player’s binding across reloads.</p>
+          <a href="https://github.com/Lumi010/minecraft-modding-portfolio/tree/main/plugins/rescue-beacon-paper">Plugin source and installation guide</a>
+        </div>
+        <div class="surface">
+          <h3>Try it on a Paper server</h3>
+          <ol>
+            <li>Use Paper 1.21.11 with Java 21.</li>
+            <li>Put the Paper JAR in <code>plugins</code> and restart the server.</li>
+            <li>Join with a regular Minecraft Java client and try the compass interaction.</li>
+          </ol>
+          <a href="https://github.com/Lumi010/minecraft-modding-portfolio/releases/download/rescue-beacon-paper-v0.1.0/rescue-beacon-paper-0.1.0.jar">Download Rescue Beacon for Paper</a>
+        </div>
+      </div>
+    </section>
+    <section class="showcase-section" id="downloads" aria-labelledby="downloads-title">
+      <h2 id="downloads-title">Downloads</h2>
+      <p>For Fabric, use a Minecraft Java 1.21.11 profile with Fabric Loader 0.20.1 or newer and Fabric API for 1.21.11. Put the Fabric JARs in the profile’s <code>mods</code> folder and extract the demo world into <code>saves</code>. Use the Paper JAR on a Paper server.</p>
+      <ul class="downloads">
+        <li><span><strong>Echo Relay</strong><small>Fabric JAR and play guide</small></span><a href="https://github.com/Lumi010/minecraft-modding-portfolio/releases/download/v0.1.0/echo-relay-0.1.0.jar">JAR</a><a href="https://github.com/Lumi010/minecraft-modding-portfolio/tree/main/mods/echo-relay">Source</a></li>
+        <li><span><strong>Echo Relay demo world</strong><small>Single-player save with a Vault Key</small></span><a href="https://github.com/Lumi010/minecraft-modding-portfolio/releases/download/v0.1.0/Echo-Relay-Demo.zip">ZIP</a></li>
+        <li><span><strong>Rescue Beacon</strong><small>Paper server plugin</small></span><a href="https://github.com/Lumi010/minecraft-modding-portfolio/releases/download/rescue-beacon-paper-v0.1.0/rescue-beacon-paper-0.1.0.jar">JAR</a><a href="https://github.com/Lumi010/minecraft-modding-portfolio/tree/main/plugins/rescue-beacon-paper">Source</a></li>
+        <li><span><strong>Rescue Beacon</strong><small>Fabric mod</small></span><a href="https://github.com/Lumi010/minecraft-modding-portfolio/releases/download/v0.1.0/rescue-beacon-0.1.0.jar">JAR</a><a href="https://github.com/Lumi010/minecraft-modding-portfolio/tree/main/mods/rescue-beacon">Source</a></li>
+        <li><span><strong>Riftstep</strong><small>Fabric blink ability with collision checks</small></span><a href="https://github.com/Lumi010/minecraft-modding-portfolio/releases/download/v0.1.0/riftstep-0.1.0.jar">JAR</a><a href="https://github.com/Lumi010/minecraft-modding-portfolio/tree/main/mods/riftstep">Source</a></li>
+      </ul>
+    </section>
+    <section class="showcase-section" id="testing" aria-labelledby="test-title">
+      <h2 id="test-title">What was tested</h2>
+      <ul class="verification">
+        <li><strong>Echo Relay</strong> · Six timing checks and a Minecraft integration test covering entry, failed sync, gate unlock, reset, and exit.</li>
+        <li><strong>Paper Rescue Beacon</strong> · Three MockBukkit tests covering delayed recall, obstruction during the countdown, and saving across a reload. Live Paper multiplayer verification is pending.</li>
+        <li><strong>Fabric Rescue Beacon</strong> · Build and startup verified. The main bind-and-recall flow was play-tested in a local world.</li>
+        <li><strong>Riftstep</strong> · Build and startup verified. The guide includes manual checks for collision, ledges, and cooldown.</li>
+      </ul>
+      <p class="detail">Run <code>./gradlew build</code> in a project folder with Java 21. Echo Relay also supports <code>./gradlew runClientGameTest</code>.</p>
+      <a href="https://github.com/Lumi010/minecraft-modding-portfolio/blob/main/SKILLS.md">Technical notes and interview prep</a>
+    </section>
+  </main>
+  <footer class="wrap footer"><a href="https://github.com/Lumi010">Muhammad Momin on GitHub</a></footer>
+</body>
+</html>

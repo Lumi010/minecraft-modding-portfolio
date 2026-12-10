@@ -1,0 +1,25 @@
+.intro { padding-block: clamp(3rem, 7vw, 6rem) 3rem; }
+.intro .lede { max-width: 48ch; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.secondary-button { display: inline-block; padding: .63rem 1rem; border: 1px solid var(--line); border-radius: .25rem; text-decoration: none; }
+.showcase-section { border-top: 1px solid var(--line); padding-block: 2.3rem 3rem; }
+.showcase-section p { max-width: 76ch; }
+.project-layout { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(1.4rem, 4vw, 3rem); align-items: start; }
+.project-layout h2 { margin-bottom: .8rem; }
+.project-layout video { display: block; width: 100%; aspect-ratio: 854 / 480; background: #0a0d12; border: 1px solid var(--line); }
+.surface { padding: 1.25rem; background: var(--surface); border: 1px solid var(--line); }
+.surface ol { margin: .65rem 0 .9rem; padding-inline-start: 1.35rem; }
+.surface li + li { margin-top: .25rem; }
+.screenshots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1.65rem; }
+.downloads, .verification { list-style: none; padding: 0; margin: 1rem 0; }
+.downloads li { display: flex; align-items: center; flex-wrap: wrap; gap: .7rem 1.2rem; border-top: 1px solid var(--line); padding-block: .85rem; }
+.downloads li:last-child { border-bottom: 1px solid var(--line); }
+.downloads li span { flex: 1 1 13rem; }
+.downloads small { display: block; color: var(--muted); font-size: .9rem; }
+.verification li { padding: .65rem 0; border-top: 1px solid var(--line); }
+.verification li:last-child { border-bottom: 1px solid var(--line); }
+code { font-family: ui-monospace, monospace; overflow-wrap: anywhere; }
+@media (max-width: 48rem) {
+  .project-layout, .screenshots { grid-template-columns: 1fr; }
+  .site-header { align-items: flex-start; flex-direction: column; }
+}

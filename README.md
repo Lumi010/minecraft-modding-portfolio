@@ -4,7 +4,7 @@ Three Fabric mods and a Paper plugin for Minecraft 1.21.11. **Echo Relay** is a 
 
 ![A cyan echo holds the blue tile during playback inside the Echo Relay vault.](docs/assets/echo-relay-replay.png)
 
-[Portfolio](https://lumi010.github.io/minecraft-modding-portfolio/) · [Download the release](https://github.com/Lumi010/minecraft-modding-portfolio/releases/tag/v0.1.0)
+[Portfolio](https://lumi010.github.io/minecraft-modding-portfolio/) · [Demos, downloads, and tests](https://lumi010.github.io/minecraft-modding-portfolio/showcase/)
 
 | Project | Gameplay | Engineering |
 | --- | --- | --- |
