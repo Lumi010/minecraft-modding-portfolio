@@ -4,6 +4,8 @@
 
 Turn a server's existing paths into a time trial. Players cross checkpoints in order, hear a split cue, and can try to beat their personal best for the current server session. Each player runs their own timer.
 
+![Course diagram showing the start, ordered checkpoints and finish](media/course-diagram.svg)
+
 Install the JAR in the server's `plugins` folder and restart. An operator builds a course in one world:
 
 1. Stand on the start block and run `/sprint setstart`.
